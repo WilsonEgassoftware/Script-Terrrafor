@@ -1,0 +1,5 @@
+azure_region   = "eastus"
+tamano_vm      = "Standard_B1s"
+admin_username = "azureuser"
+# Reemplaza con el contenido de tu clave pública (~/.ssh/id_ed25519.pub o ~/.ssh/id_rsa.pub)
+ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIExampleKeyReplaceWithYourOwnPublicKey techustart-dev"
